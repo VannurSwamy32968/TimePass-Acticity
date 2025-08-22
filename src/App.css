@@ -1,0 +1,126 @@
+/* Global Reset */
+* {
+  border: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar Section */
+.navSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  background-color: black;
+  color: white;
+  padding: 0 20px;
+  flex-wrap: wrap; /* Allows items to wrap on smaller screens */
+}
+
+/* Left Section (Logo) */
+.left {
+  flex: 2;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+/* Centre Section (Menu) */
+.centre {
+  flex: 4;
+}
+
+.centre ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.centre ul li {
+  list-style: none;
+  margin: 0 15px;
+}
+
+/* Right Section (Search / Buttons) */
+.right {
+  flex: 4;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Search Box */
+.search {
+  flex: 2;
+}
+
+.search input {
+  height: 30px;
+  width: 100%;
+  border-radius: 3px;
+  padding: 0 5px;
+}
+
+/* Banner */
+.banner img {
+  width: 100%;
+  height: auto;
+}
+
+/* Men Images Section */
+.menImages {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.menImages img {
+  width: 195px;
+  height: 220px;
+  margin: 10px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* ======================= */
+/* Responsive Media Queries */
+/* ======================= */
+
+/* Tablets / Medium Screens */
+@media (max-width: 992px) {
+  .navSection {
+    flex-direction: column;
+    height: auto;
+    padding: 10px;
+  }
+  .centre ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  .right {
+    justify-content: center;
+    margin-top: 10px;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 600px) {
+  .left {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .centre ul li {
+    margin: 10px 0;
+  }
+  .search {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .menImages img {
+    width: 45%;
+    height: auto;
+  }
+}
